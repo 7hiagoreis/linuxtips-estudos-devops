@@ -283,7 +283,7 @@ Copie a chave para o diretório SSH, substituindo `nome-da-chave.pem` pelo nome 
 cp /mnt/Compartilhada/nome-da-chave.pem ~/.ssh/chave-ec2-aws.pem
 ```
 <p align="center"> <img src="images/ssh-ec2-img018.png" alt="Copiando a chave para a máquina virtual"> </p>
-<p align="right"><i>(Imagem 18: Copiando a chave para a máquina virtual</i>
+<p align="right"><i>(Imagem 19: Copiando a chave para a máquina virtual</i>
 
 ---
 
@@ -296,7 +296,7 @@ ls -l ~/.ssh/
 ```
 
 <p align="center"> <img src="images/ssh-ec2-img019.png" alt="Copiando a chave para a máquina virtual"> </p>
-<p align="right"><i>(Imagem 19: Copiando a chave para a máquina virtual</i>
+<p align="right"><i>(Imagem 20: Copiando a chave para a máquina virtual</i>
 
 ---
 
@@ -309,7 +309,7 @@ chmod 400 ~/.ssh/chave-ec2-aws.pem
 ```
 
 <p align="center"> <img src="images/ssh-ec2-img020.png" alt="Alterando as permissões da chave"> </p>
-<p align="right"><i>(Imagem 20: Alterando as permissões da chave</i>
+<p align="right"><i>(Imagem 21: Alterando as permissões da chave</i>
 
 <br></br>
 
@@ -327,7 +327,7 @@ ls -l ~/.ssh/chave-ec2-aws.pem
 ```
 
 <p align="center"> <img src="images/ssh-ec2-img021.png" alt="Consultando as permissões da chave"> </p>
-<p align="right"><i>(Imagem 21: Consultando as permissões da chave</i>
+<p align="right"><i>(Imagem 22: Consultando as permissões da chave</i>
 
 ---
 
@@ -344,7 +344,7 @@ ssh -i ~/.ssh/chave-ec2-aws.pem ubuntu@IP_PUBLICO_DA_EC2
 Substitua o `IP_PUBLICO_DA_EC2` pelo endereço IPv4 público da instância.
 
 <p align="center"> <img src="images/ssh-ec2-img022.png" alt="Conectando via SSH / EC2"> </p>
-<p align="right"><i>(Imagem 22: Conectando via SSH / EC2)</i>
+<p align="right"><i>(Imagem 23: Conectando via SSH / EC2)</i>
 
 ---
 
@@ -353,7 +353,7 @@ Substitua o `IP_PUBLICO_DA_EC2` pelo endereço IPv4 público da instância.
 Na primeira conexão, confira a identidade do servidor antes de aceitar a sua chave de identificação. 
 
 <p align="center"> <img src="images/ssh-ec2-img023.png" alt="Confirmação da Identidade / EC2"> </p>
-<p align="right"><i>(Imagem 23: Confirmação da Identidade / EC2)</i>
+<p align="right"><i>(Imagem 24: Confirmação da Identidade / EC2)</i>
 
 ---
 
@@ -362,7 +362,7 @@ Na primeira conexão, confira a identidade do servidor antes de aceitar a sua ch
 Digite "yes" para prosseguir.
 
 <p align="center"> <img src="images/ssh-ec2-img024.png" alt="Aguardando a confirmação / EC2"> </p>
-<p align="right"><i>(Imagem 24: Aguardando a confirmação / EC2)</i>
+<p align="right"><i>(Imagem 25: Aguardando a confirmação / EC2)</i>
 
 ---
 
@@ -371,7 +371,7 @@ Digite "yes" para prosseguir.
 Com acesso autorizado será exibida a mensagem de boas vindas a instância EC2 Ubuntu Server.
 
 <p align="center"> <img src="images/ssh-ec2-img025.png" alt="Conectado / EC2"> </p>
-<p align="right"><i>(Imagem 25: Conectado / EC2)</i>
+<p align="right"><i>(Imagem 26: Conectado / EC2)</i>
 
 <br></br>
 
@@ -382,7 +382,7 @@ exit
 ```
 
 <p align="center"> <img src="images/ssh-ec2-img026.png" alt="Conectado / EC2"> </p>
-<p align="right"><i>(Imagem 26: Conectado / EC2)</i>
+<p align="right"><i>(Imagem 27: Conectado / EC2)</i>
 
 ---
 
@@ -403,7 +403,7 @@ ssh-copy-id \
 Substitua `IP_PUBLICO_DA_EC2` pelo endereço IPv4 público da instância.
 
 <p align="center"> <img src="images/ssh-ec2-img027.png" alt="Executando o comando ssh-copy-id"> </p>
-<p align="right"><i>(Imagem 27: Executando o comando ssh-copy-id)</i>
+<p align="right"><i>(Imagem 28: Executando o comando ssh-copy-id)</i>
 
 <br></br>
 
@@ -414,7 +414,7 @@ ssh-copy-id -f -i ~/.ssh/id_ed25519.pub -o "IdentityFile=$HOME/.ssh/chave-ec2-aw
 ```
 
 <p align="center"> <img src="images/ssh-ec2-img028.png" alt="Executando o comando ssh-copy-id"> </p>
-<p align="right"><i>(Imagem 28: Executando o comando ssh-copy-id)</i>
+<p align="right"><i>(Imagem 29: Executando o comando ssh-copy-id)</i>
 
 <br></br>
 
@@ -424,7 +424,7 @@ O comando utiliza a chave privada da AWS para autenticar a conexão inicial e in
 Caso seja solicitada uma confirmação da identidade do servidor, confira a chave apresentada antes de aceitar.
 
 <p align="center"> <img src="images/ssh-ec2-img029.png" alt="Executando o comando ssh-copy-id"> </p>
-<p align="right"><i>(Imagem 29: Executando o comando ssh-copy-id)</i>
+<p align="right"><i>(Imagem 30: Executando o comando ssh-copy-id)</i>
 
 <br></br>
 
@@ -442,7 +442,7 @@ ssh -i ~/.ssh/id_ed25519 ubuntu@IP_PUBLICO_DA_EC2
 ```
 
 <p align="center"> <img src="images/ssh-ec2-img030.png" alt="Conectando na EC2"> </p>
-<p align="right"><i>(Imagem 30: Conectando na EC2)</i>
+<p align="right"><i>(Imagem 31: Conectando na EC2)</i>
 
 ---
 
@@ -451,7 +451,7 @@ ssh -i ~/.ssh/id_ed25519 ubuntu@IP_PUBLICO_DA_EC2
 Digite a senha (passphrase) da chave e pressione <kbd>Enter</kbd>
 
 <p align="center"> <img src="images/ssh-ec2-img031.png" alt="Digite a senha (passphrase)"> </p>
-<p align="right"><i>(Imagem 31: Digite a senha / Passphrase)</i>
+<p align="right"><i>(Imagem 32: Digite a senha / Passphrase)</i>
 
 ---
 
@@ -460,7 +460,7 @@ Digite a senha (passphrase) da chave e pressione <kbd>Enter</kbd>
 Caso a conexão seja estabelecida, a chave pessoal está funcionando para autenticação na EC2.
 
 <p align="center"> <img src="images/ssh-ec2-img032.png" alt="Conectado na EC2"> </p>
-<p align="right"><i>(Imagem 32: Conectado na EC2)</i>
+<p align="right"><i>(Imagem 33: Conectado na EC2)</i>
 
 ---
 
@@ -474,7 +474,7 @@ whoami
 ```
 
 <p align="center"> <img src="images/ssh-ec2-img-whoami.png" alt="Conectado na EC2"> </p>
-<p align="right"><i>(Imagem 33: Conectado na EC2)</i>
+<p align="right"><i>(Imagem 34: Conectado na EC2)</i>
 
 ---
 
@@ -487,7 +487,7 @@ exit
 ```
 
 <p align="center"> <img src="images/ssh-ec2-img-exit.png" alt="Desonectando da EC2"> </p>
-<p align="right"><i>(Imagem 34: Desonectando da EC2)</i>
+<p align="right"><i>(Imagem 35: Desonectando da EC2)</i>
 
 ---
 
@@ -504,7 +504,7 @@ vim ~/.ssh/config
 ```
 
 <p align="center"> <img src="images/ssh-ec2-img033.png" alt="Editando o arquivo config"> </p>
-<p align="right"><i>(Imagem 35: Editando o arquivo config)</i>
+<p align="right"><i>(Imagem 36: Editando o arquivo config)</i>
 
 ---
 
@@ -523,7 +523,7 @@ Host ec2-lab
 Substitua `IP_PUBLICO_DA_EC2` pelo endereço IPv4 público da instância.
 
 <p align="center"> <img src="images/ssh-ec2-img034.png" alt="Editando o arquivo config"> </p>
-<p align="right"><i>(Imagem 36: Editando o arquivo config)</i>
+<p align="right"><i>(Imagem 37: Editando o arquivo config)</i>
 
 ---
 
@@ -536,7 +536,7 @@ chmod 600 ~/.ssh/config
 ```
 
 <p align="center"> <img src="images/ssh-ec2-img-config.png" alt="Editando o arquivo config"> </p>
-<p align="right"><i>(Imagem 37: Editando o arquivo config)</i>
+<p align="right"><i>(Imagem 38: Editando o arquivo config)</i>
 
 ---
 
@@ -549,7 +549,7 @@ ssh ec2-lab
 ```
 
 <p align="center"> <img src="images/ssh-ec2-img035.png" alt="Conectando na EC2 com chave e alias"> </p>
-<p align="right"><i>(Imagem 36: Conectando na EC2 com chave e alias)</i>
+<p align="right"><i>(Imagem 39: Conectando na EC2 com chave e alias)</i>
 
 ---
 
@@ -558,7 +558,7 @@ ssh ec2-lab
 O alias permite utilizar um nome curto para a conexão, sem precisar informar o endereço IP e o caminho da chave em cada comando.
 
 <p align="center"> <img src="images/ssh-ec2-img036.png" alt="Conectado na EC2 com chave e alias"> </p>
-<p align="right"><i>(Imagem 37: Conectado na EC2 com chave e alias)</i>
+<p align="right"><i>(Imagem 40: Conectado na EC2 com chave e alias)</i>
 
 ---
 
