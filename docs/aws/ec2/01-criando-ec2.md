@@ -214,8 +214,13 @@ O Amazon EC2 (Elastic Compute Cloud) é um serviço da AWS que fornece servidore
 
 5. Para este exemplo, iremos utilizar a instância `t3.micro` (disponível no plano Free Tier).
 
-<p align="center"> <img src="images/ec2-img021.png" alt="Painel de Controle / Criando EC2"> </p>
-<p align="right"><i>(Imagem 21: Definindo a Instância / Criando EC2)</i>
+<p align="center">
+  <img src="images/ec2-img021.png" alt="Painel de Controle / Criando EC2">
+</p>
+
+<div align="right">
+  <i>(Imagem 21: Definindo a Instância / Criando EC2)</i>
+</div>
 
 ---
 
